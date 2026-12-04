@@ -4,6 +4,12 @@
 
 Noxorbit is a full-stack web application in active development. Its current focus is a reliable workspace for organising team projects, tasks and personal goals. Intelligent workspace features are part of the longer-term product vision, not a claim of shipped AI functionality.
 
+## Development approach and my contribution
+
+Noxorbit is a personal learning and product-development project. I implemented registration and login with technical guidance and created the initial users, OTP and session tables. I used AI-assisted development to extend the workspace, project, task and other application features, and relied on guidance for the additional database migrations.
+
+I also direct the product design, review application workflows and test changes. My understanding of frontend development, database design and the wider implementation is still developing. The full feature list below describes the application, not a claim that I independently wrote every component.
+
 ## Current functionality
 
 | Area | Capabilities |
